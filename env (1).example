@@ -1,0 +1,17 @@
+# این فایل رو کپی کنید به یه فایل جدید به اسم ".env" و مقادیر واقعی رو داخلش بذارید.
+# فایل .env هرگز نباید جایی (مثل گیت‌هاب عمومی) آپلود بشه.
+
+# توکنی که از @BotFather گرفتید
+BOT_TOKEN=8617273503:AAEx-RPCs2qv8ZR8hvVVRQCTERvKR3txUmQ
+
+# آیدی عددی تلگرام ادمین‌ها، با کاما جدا شده (بدون فاصله)
+ADMIN_IDS=466908525
+# آدرس پایه‌ی پنل Virtualizor (بدون اسلش انتهایی)
+VIRTUALIZOR_BASE_URL=https://94.183.216.2:4083
+
+# از پنل Virtualizor > API Credentials گرفته شده
+VIRTUALIZOR_API_KEY=VOQDKVRW1FAFRHPQ
+VIRTUALIZOR_API_PASS=Zk8B9NyTRkndUUBjakuPWW5jB5z2PsPn	
+
+# مسیر فایل دیتابیس (پیش‌فرض همین خوبه)
+DB_PATH=pengu_bot.db
